@@ -1,0 +1,296 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Leo\\source\\repos\\SalesManagement-API\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{ABF33A4E-9A72-44E7-B321-BE265A87EE75}|SalesManagement.Application\\SalesManagement.Application.csproj|c:\\users\\leo\\source\\repos\\salesmanagement-api\\salesmanagement.application\\features\\orders\\changeorderstatus\\changeorderstatushandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABF33A4E-9A72-44E7-B321-BE265A87EE75}|SalesManagement.Application\\SalesManagement.Application.csproj|solutionrelative:salesmanagement.application\\features\\orders\\changeorderstatus\\changeorderstatushandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85FFC1E4-4706-4487-9EA2-AD1519E5D686}|SalesManagement.Application.Tests\\SalesManagement.Application.Tests.csproj|c:\\users\\leo\\source\\repos\\salesmanagement-api\\salesmanagement.application.tests\\orders\\changeorderstatushandlertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85FFC1E4-4706-4487-9EA2-AD1519E5D686}|SalesManagement.Application.Tests\\SalesManagement.Application.Tests.csproj|solutionrelative:salesmanagement.application.tests\\orders\\changeorderstatushandlertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85FFC1E4-4706-4487-9EA2-AD1519E5D686}|SalesManagement.Application.Tests\\SalesManagement.Application.Tests.csproj|c:\\users\\leo\\source\\repos\\salesmanagement-api\\salesmanagement.application.tests\\orders\\createorderhandlertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85FFC1E4-4706-4487-9EA2-AD1519E5D686}|SalesManagement.Application.Tests\\SalesManagement.Application.Tests.csproj|solutionrelative:salesmanagement.application.tests\\orders\\createorderhandlertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC12835A-E50C-40D3-9FBF-27653DBFCED1}|SalesManagement.Domain\\SalesManagement.Domain.csproj|c:\\users\\leo\\source\\repos\\salesmanagement-api\\salesmanagement.domain\\entities\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC12835A-E50C-40D3-9FBF-27653DBFCED1}|SalesManagement.Domain\\SalesManagement.Domain.csproj|solutionrelative:salesmanagement.domain\\entities\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABF33A4E-9A72-44E7-B321-BE265A87EE75}|SalesManagement.Application\\SalesManagement.Application.csproj|c:\\users\\leo\\source\\repos\\salesmanagement-api\\salesmanagement.application\\interfaces\\repositories\\iorderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABF33A4E-9A72-44E7-B321-BE265A87EE75}|SalesManagement.Application\\SalesManagement.Application.csproj|solutionrelative:salesmanagement.application\\interfaces\\repositories\\iorderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABF33A4E-9A72-44E7-B321-BE265A87EE75}|SalesManagement.Application\\SalesManagement.Application.csproj|c:\\users\\leo\\source\\repos\\salesmanagement-api\\salesmanagement.application\\features\\orders\\changeorderstatus\\changeorderstatuscommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABF33A4E-9A72-44E7-B321-BE265A87EE75}|SalesManagement.Application\\SalesManagement.Application.csproj|solutionrelative:salesmanagement.application\\features\\orders\\changeorderstatus\\changeorderstatuscommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABF33A4E-9A72-44E7-B321-BE265A87EE75}|SalesManagement.Application\\SalesManagement.Application.csproj|c:\\users\\leo\\source\\repos\\salesmanagement-api\\salesmanagement.application\\features\\orders\\createorder\\createorderhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABF33A4E-9A72-44E7-B321-BE265A87EE75}|SalesManagement.Application\\SalesManagement.Application.csproj|solutionrelative:salesmanagement.application\\features\\orders\\createorder\\createorderhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABF33A4E-9A72-44E7-B321-BE265A87EE75}|SalesManagement.Application\\SalesManagement.Application.csproj|c:\\users\\leo\\source\\repos\\salesmanagement-api\\salesmanagement.application\\features\\orders\\createorder\\createorderitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABF33A4E-9A72-44E7-B321-BE265A87EE75}|SalesManagement.Application\\SalesManagement.Application.csproj|solutionrelative:salesmanagement.application\\features\\orders\\createorder\\createorderitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABF33A4E-9A72-44E7-B321-BE265A87EE75}|SalesManagement.Application\\SalesManagement.Application.csproj|c:\\users\\leo\\source\\repos\\salesmanagement-api\\salesmanagement.application\\features\\orders\\createorder\\createordercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABF33A4E-9A72-44E7-B321-BE265A87EE75}|SalesManagement.Application\\SalesManagement.Application.csproj|solutionrelative:salesmanagement.application\\features\\orders\\createorder\\createordercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABF33A4E-9A72-44E7-B321-BE265A87EE75}|SalesManagement.Application\\SalesManagement.Application.csproj|c:\\users\\leo\\source\\repos\\salesmanagement-api\\salesmanagement.application\\exceptions\\businessexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABF33A4E-9A72-44E7-B321-BE265A87EE75}|SalesManagement.Application\\SalesManagement.Application.csproj|solutionrelative:salesmanagement.application\\exceptions\\businessexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABF33A4E-9A72-44E7-B321-BE265A87EE75}|SalesManagement.Application\\SalesManagement.Application.csproj|c:\\users\\leo\\source\\repos\\salesmanagement-api\\salesmanagement.application\\exceptions\\notfoundexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABF33A4E-9A72-44E7-B321-BE265A87EE75}|SalesManagement.Application\\SalesManagement.Application.csproj|solutionrelative:salesmanagement.application\\exceptions\\notfoundexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABF33A4E-9A72-44E7-B321-BE265A87EE75}|SalesManagement.Application\\SalesManagement.Application.csproj|c:\\users\\leo\\source\\repos\\salesmanagement-api\\salesmanagement.application\\interfaces\\repositories\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABF33A4E-9A72-44E7-B321-BE265A87EE75}|SalesManagement.Application\\SalesManagement.Application.csproj|solutionrelative:salesmanagement.application\\interfaces\\repositories\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABF33A4E-9A72-44E7-B321-BE265A87EE75}|SalesManagement.Application\\SalesManagement.Application.csproj|c:\\users\\leo\\source\\repos\\salesmanagement-api\\salesmanagement.application\\interfaces\\repositories\\icustomerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABF33A4E-9A72-44E7-B321-BE265A87EE75}|SalesManagement.Application\\SalesManagement.Application.csproj|solutionrelative:salesmanagement.application\\interfaces\\repositories\\icustomerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC12835A-E50C-40D3-9FBF-27653DBFCED1}|SalesManagement.Domain\\SalesManagement.Domain.csproj|c:\\users\\leo\\source\\repos\\salesmanagement-api\\salesmanagement.domain\\entities\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC12835A-E50C-40D3-9FBF-27653DBFCED1}|SalesManagement.Domain\\SalesManagement.Domain.csproj|solutionrelative:salesmanagement.domain\\entities\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC12835A-E50C-40D3-9FBF-27653DBFCED1}|SalesManagement.Domain\\SalesManagement.Domain.csproj|c:\\users\\leo\\source\\repos\\salesmanagement-api\\salesmanagement.domain\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC12835A-E50C-40D3-9FBF-27653DBFCED1}|SalesManagement.Domain\\SalesManagement.Domain.csproj|solutionrelative:salesmanagement.domain\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC12835A-E50C-40D3-9FBF-27653DBFCED1}|SalesManagement.Domain\\SalesManagement.Domain.csproj|c:\\users\\leo\\source\\repos\\salesmanagement-api\\salesmanagement.domain\\enums\\orderstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC12835A-E50C-40D3-9FBF-27653DBFCED1}|SalesManagement.Domain\\SalesManagement.Domain.csproj|solutionrelative:salesmanagement.domain\\enums\\orderstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ChangeOrderStatusHandlerTests.cs",
+              "DocumentMoniker": "C:\\Users\\Leo\\source\\repos\\SalesManagement-API\\SalesManagement.Application.Tests\\Orders\\ChangeOrderStatusHandlerTests.cs",
+              "RelativeDocumentMoniker": "SalesManagement.Application.Tests\\Orders\\ChangeOrderStatusHandlerTests.cs",
+              "ToolTip": "C:\\Users\\Leo\\source\\repos\\SalesManagement-API\\SalesManagement.Application.Tests\\Orders\\ChangeOrderStatusHandlerTests.cs",
+              "RelativeToolTip": "SalesManagement.Application.Tests\\Orders\\ChangeOrderStatusHandlerTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T23:34:19.783Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ChangeOrderStatusHandler.cs",
+              "DocumentMoniker": "C:\\Users\\Leo\\source\\repos\\SalesManagement-API\\SalesManagement.Application\\Features\\Orders\\ChangeOrderStatus\\ChangeOrderStatusHandler.cs",
+              "RelativeDocumentMoniker": "SalesManagement.Application\\Features\\Orders\\ChangeOrderStatus\\ChangeOrderStatusHandler.cs",
+              "ToolTip": "C:\\Users\\Leo\\source\\repos\\SalesManagement-API\\SalesManagement.Application\\Features\\Orders\\ChangeOrderStatus\\ChangeOrderStatusHandler.cs",
+              "RelativeToolTip": "SalesManagement.Application\\Features\\Orders\\ChangeOrderStatus\\ChangeOrderStatusHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwA4AAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T23:19:31.756Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CreateOrderHandlerTests.cs",
+              "DocumentMoniker": "C:\\Users\\Leo\\source\\repos\\SalesManagement-API\\SalesManagement.Application.Tests\\Orders\\CreateOrderHandlerTests.cs",
+              "RelativeDocumentMoniker": "SalesManagement.Application.Tests\\Orders\\CreateOrderHandlerTests.cs",
+              "ToolTip": "C:\\Users\\Leo\\source\\repos\\SalesManagement-API\\SalesManagement.Application.Tests\\Orders\\CreateOrderHandlerTests.cs",
+              "RelativeToolTip": "SalesManagement.Application.Tests\\Orders\\CreateOrderHandlerTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T23:32:55.876Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IOrderRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Leo\\source\\repos\\SalesManagement-API\\SalesManagement.Application\\Interfaces\\Repositories\\IOrderRepository.cs",
+              "RelativeDocumentMoniker": "SalesManagement.Application\\Interfaces\\Repositories\\IOrderRepository.cs",
+              "ToolTip": "C:\\Users\\Leo\\source\\repos\\SalesManagement-API\\SalesManagement.Application\\Interfaces\\Repositories\\IOrderRepository.cs",
+              "RelativeToolTip": "SalesManagement.Application\\Interfaces\\Repositories\\IOrderRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T23:02:39.231Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\Leo\\source\\repos\\SalesManagement-API\\SalesManagement.Domain\\Entities\\Order.cs",
+              "RelativeDocumentMoniker": "SalesManagement.Domain\\Entities\\Order.cs",
+              "ToolTip": "C:\\Users\\Leo\\source\\repos\\SalesManagement-API\\SalesManagement.Domain\\Entities\\Order.cs",
+              "RelativeToolTip": "SalesManagement.Domain\\Entities\\Order.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAwCsAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-11T03:47:33.837Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ChangeOrderStatusCommand.cs",
+              "DocumentMoniker": "C:\\Users\\Leo\\source\\repos\\SalesManagement-API\\SalesManagement.Application\\Features\\Orders\\ChangeOrderStatus\\ChangeOrderStatusCommand.cs",
+              "RelativeDocumentMoniker": "SalesManagement.Application\\Features\\Orders\\ChangeOrderStatus\\ChangeOrderStatusCommand.cs",
+              "ToolTip": "C:\\Users\\Leo\\source\\repos\\SalesManagement-API\\SalesManagement.Application\\Features\\Orders\\ChangeOrderStatus\\ChangeOrderStatusCommand.cs",
+              "RelativeToolTip": "SalesManagement.Application\\Features\\Orders\\ChangeOrderStatus\\ChangeOrderStatusCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T23:19:20.727Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CreateOrderHandler.cs",
+              "DocumentMoniker": "C:\\Users\\Leo\\source\\repos\\SalesManagement-API\\SalesManagement.Application\\Features\\Orders\\CreateOrder\\CreateOrderHandler.cs",
+              "RelativeDocumentMoniker": "SalesManagement.Application\\Features\\Orders\\CreateOrder\\CreateOrderHandler.cs",
+              "ToolTip": "C:\\Users\\Leo\\source\\repos\\SalesManagement-API\\SalesManagement.Application\\Features\\Orders\\CreateOrder\\CreateOrderHandler.cs",
+              "RelativeToolTip": "SalesManagement.Application\\Features\\Orders\\CreateOrder\\CreateOrderHandler.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAACYAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T22:56:04.863Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CreateOrderItemDto.cs",
+              "DocumentMoniker": "C:\\Users\\Leo\\source\\repos\\SalesManagement-API\\SalesManagement.Application\\Features\\Orders\\CreateOrder\\CreateOrderItemDto.cs",
+              "RelativeDocumentMoniker": "SalesManagement.Application\\Features\\Orders\\CreateOrder\\CreateOrderItemDto.cs",
+              "ToolTip": "C:\\Users\\Leo\\source\\repos\\SalesManagement-API\\SalesManagement.Application\\Features\\Orders\\CreateOrder\\CreateOrderItemDto.cs",
+              "RelativeToolTip": "SalesManagement.Application\\Features\\Orders\\CreateOrder\\CreateOrderItemDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T23:15:14.119Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CreateOrderCommand.cs",
+              "DocumentMoniker": "C:\\Users\\Leo\\source\\repos\\SalesManagement-API\\SalesManagement.Application\\Features\\Orders\\CreateOrder\\CreateOrderCommand.cs",
+              "RelativeDocumentMoniker": "SalesManagement.Application\\Features\\Orders\\CreateOrder\\CreateOrderCommand.cs",
+              "ToolTip": "C:\\Users\\Leo\\source\\repos\\SalesManagement-API\\SalesManagement.Application\\Features\\Orders\\CreateOrder\\CreateOrderCommand.cs",
+              "RelativeToolTip": "SalesManagement.Application\\Features\\Orders\\CreateOrder\\CreateOrderCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T22:55:33.578Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "BusinessException.cs",
+              "DocumentMoniker": "C:\\Users\\Leo\\source\\repos\\SalesManagement-API\\SalesManagement.Application\\Exceptions\\BusinessException.cs",
+              "RelativeDocumentMoniker": "SalesManagement.Application\\Exceptions\\BusinessException.cs",
+              "ToolTip": "C:\\Users\\Leo\\source\\repos\\SalesManagement-API\\SalesManagement.Application\\Exceptions\\BusinessException.cs",
+              "RelativeToolTip": "SalesManagement.Application\\Exceptions\\BusinessException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T23:05:10.512Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "NotFoundException.cs",
+              "DocumentMoniker": "C:\\Users\\Leo\\source\\repos\\SalesManagement-API\\SalesManagement.Application\\Exceptions\\NotFoundException.cs",
+              "RelativeDocumentMoniker": "SalesManagement.Application\\Exceptions\\NotFoundException.cs",
+              "ToolTip": "C:\\Users\\Leo\\source\\repos\\SalesManagement-API\\SalesManagement.Application\\Exceptions\\NotFoundException.cs",
+              "RelativeToolTip": "SalesManagement.Application\\Exceptions\\NotFoundException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T23:04:47.774Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "IProductRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Leo\\source\\repos\\SalesManagement-API\\SalesManagement.Application\\Interfaces\\Repositories\\IProductRepository.cs",
+              "RelativeDocumentMoniker": "SalesManagement.Application\\Interfaces\\Repositories\\IProductRepository.cs",
+              "ToolTip": "C:\\Users\\Leo\\source\\repos\\SalesManagement-API\\SalesManagement.Application\\Interfaces\\Repositories\\IProductRepository.cs",
+              "RelativeToolTip": "SalesManagement.Application\\Interfaces\\Repositories\\IProductRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T23:12:30.216Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ICustomerRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Leo\\source\\repos\\SalesManagement-API\\SalesManagement.Application\\Interfaces\\Repositories\\ICustomerRepository.cs",
+              "RelativeDocumentMoniker": "SalesManagement.Application\\Interfaces\\Repositories\\ICustomerRepository.cs",
+              "ToolTip": "C:\\Users\\Leo\\source\\repos\\SalesManagement-API\\SalesManagement.Application\\Interfaces\\Repositories\\ICustomerRepository.cs",
+              "RelativeToolTip": "SalesManagement.Application\\Interfaces\\Repositories\\ICustomerRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T23:12:39.701Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "OrderItem.cs",
+              "DocumentMoniker": "C:\\Users\\Leo\\source\\repos\\SalesManagement-API\\SalesManagement.Domain\\Entities\\OrderItem.cs",
+              "RelativeDocumentMoniker": "SalesManagement.Domain\\Entities\\OrderItem.cs",
+              "ToolTip": "C:\\Users\\Leo\\source\\repos\\SalesManagement-API\\SalesManagement.Domain\\Entities\\OrderItem.cs",
+              "RelativeToolTip": "SalesManagement.Domain\\Entities\\OrderItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T22:25:04.951Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\Leo\\source\\repos\\SalesManagement-API\\SalesManagement.Domain\\Entities\\Product.cs",
+              "RelativeDocumentMoniker": "SalesManagement.Domain\\Entities\\Product.cs",
+              "ToolTip": "C:\\Users\\Leo\\source\\repos\\SalesManagement-API\\SalesManagement.Domain\\Entities\\Product.cs",
+              "RelativeToolTip": "SalesManagement.Domain\\Entities\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T22:22:44.979Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "OrderStatus.cs",
+              "DocumentMoniker": "C:\\Users\\Leo\\source\\repos\\SalesManagement-API\\SalesManagement.Domain\\Enums\\OrderStatus.cs",
+              "RelativeDocumentMoniker": "SalesManagement.Domain\\Enums\\OrderStatus.cs",
+              "ToolTip": "C:\\Users\\Leo\\source\\repos\\SalesManagement-API\\SalesManagement.Domain\\Enums\\OrderStatus.cs",
+              "RelativeToolTip": "SalesManagement.Domain\\Enums\\OrderStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T22:19:56.01Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
