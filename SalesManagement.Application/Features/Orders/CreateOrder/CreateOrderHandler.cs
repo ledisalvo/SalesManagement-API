@@ -1,5 +1,6 @@
 ﻿using SalesManagement.Application.Exceptions;
 using SalesManagement.Domain.Entities;
+using MediatR;
 
 namespace SalesManagement.Application.Features.Orders.CreateOrder
 {

@@ -1,4 +1,5 @@
-﻿using SalesManagement.Application.Exceptions;
+﻿using MediatR;
+using SalesManagement.Application.Exceptions;
 
 namespace SalesManagement.Application.Features.Orders.ChangeOrderStatus
 {

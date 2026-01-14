@@ -1,4 +1,5 @@
 ﻿using SalesManagement.Domain.Enums;
+using SalesManagement.Domain.Exceptions;
 using System;
 using System.Collections.Generic;
 using System.Linq;

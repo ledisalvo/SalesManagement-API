@@ -4,9 +4,9 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace SalesManagement.Domain.Entities
+namespace SalesManagement.Infrastructure.Persistence.Configurations
 {
-    internal class Order
+    internal class ProductConfiguration
     {
     }
 }

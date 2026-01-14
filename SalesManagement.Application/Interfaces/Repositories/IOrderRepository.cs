@@ -7,6 +7,7 @@ namespace SalesManagement.Application
         Task AddAsync(Order order);
         Task<Order?> GetByIdAsync(Guid id);
         Task UpdateAsync(Order order);
+        Task<List<Order>> GetByCustomerIdAsync(Guid customerId);
     }
 
 }

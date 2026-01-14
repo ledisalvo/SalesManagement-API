@@ -1,4 +1,5 @@
-﻿using SalesManagement.Domain.Enums;
+﻿using MediatR;
+using SalesManagement.Domain.Enums;
 
 namespace SalesManagement.Application.Features.Orders.ChangeOrderStatus
 {

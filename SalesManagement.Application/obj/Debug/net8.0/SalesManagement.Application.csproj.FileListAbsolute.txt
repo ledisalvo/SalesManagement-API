@@ -1,0 +1,16 @@
+C:\Users\ledis\source\repos\SalesManagement-API\SalesManagement.Application\obj\Debug\net8.0\SalesManagement.Application.csproj.AssemblyReference.cache
+C:\Users\ledis\source\repos\SalesManagement-API\SalesManagement.Application\obj\Debug\net8.0\SalesManagement.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ledis\source\repos\SalesManagement-API\SalesManagement.Application\obj\Debug\net8.0\SalesManagement.Application.AssemblyInfoInputs.cache
+C:\Users\ledis\source\repos\SalesManagement-API\SalesManagement.Application\obj\Debug\net8.0\SalesManagement.Application.AssemblyInfo.cs
+C:\Users\ledis\source\repos\SalesManagement-API\SalesManagement.Application\obj\Debug\net8.0\SalesManagement.Application.csproj.CoreCompileInputs.cache
+C:\Users\ledis\source\repos\SalesManagement-API\SalesManagement.Application\obj\Debug\net8.0\SalesManagement.Application.sourcelink.json
+C:\Users\ledis\source\repos\SalesManagement-API\SalesManagement.Application\bin\Debug\net8.0\SalesManagement.Application.deps.json
+C:\Users\ledis\source\repos\SalesManagement-API\SalesManagement.Application\bin\Debug\net8.0\SalesManagement.Application.dll
+C:\Users\ledis\source\repos\SalesManagement-API\SalesManagement.Application\bin\Debug\net8.0\SalesManagement.Application.pdb
+C:\Users\ledis\source\repos\SalesManagement-API\SalesManagement.Application\bin\Debug\net8.0\SalesManagement.Domain.dll
+C:\Users\ledis\source\repos\SalesManagement-API\SalesManagement.Application\bin\Debug\net8.0\SalesManagement.Domain.pdb
+C:\Users\ledis\source\repos\SalesManagement-API\SalesManagement.Application\obj\Debug\net8.0\SalesMan.0A0B8F87.Up2Date
+C:\Users\ledis\source\repos\SalesManagement-API\SalesManagement.Application\obj\Debug\net8.0\SalesManagement.Application.dll
+C:\Users\ledis\source\repos\SalesManagement-API\SalesManagement.Application\obj\Debug\net8.0\refint\SalesManagement.Application.dll
+C:\Users\ledis\source\repos\SalesManagement-API\SalesManagement.Application\obj\Debug\net8.0\SalesManagement.Application.pdb
+C:\Users\ledis\source\repos\SalesManagement-API\SalesManagement.Application\obj\Debug\net8.0\ref\SalesManagement.Application.dll

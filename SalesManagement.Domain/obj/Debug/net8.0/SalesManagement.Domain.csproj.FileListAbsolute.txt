@@ -1,0 +1,12 @@
+C:\Users\ledis\source\repos\SalesManagement-API\SalesManagement.Domain\obj\Debug\net8.0\SalesManagement.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ledis\source\repos\SalesManagement-API\SalesManagement.Domain\obj\Debug\net8.0\SalesManagement.Domain.AssemblyInfoInputs.cache
+C:\Users\ledis\source\repos\SalesManagement-API\SalesManagement.Domain\obj\Debug\net8.0\SalesManagement.Domain.AssemblyInfo.cs
+C:\Users\ledis\source\repos\SalesManagement-API\SalesManagement.Domain\obj\Debug\net8.0\SalesManagement.Domain.csproj.CoreCompileInputs.cache
+C:\Users\ledis\source\repos\SalesManagement-API\SalesManagement.Domain\obj\Debug\net8.0\SalesManagement.Domain.sourcelink.json
+C:\Users\ledis\source\repos\SalesManagement-API\SalesManagement.Domain\bin\Debug\net8.0\SalesManagement.Domain.deps.json
+C:\Users\ledis\source\repos\SalesManagement-API\SalesManagement.Domain\bin\Debug\net8.0\SalesManagement.Domain.dll
+C:\Users\ledis\source\repos\SalesManagement-API\SalesManagement.Domain\bin\Debug\net8.0\SalesManagement.Domain.pdb
+C:\Users\ledis\source\repos\SalesManagement-API\SalesManagement.Domain\obj\Debug\net8.0\SalesManagement.Domain.dll
+C:\Users\ledis\source\repos\SalesManagement-API\SalesManagement.Domain\obj\Debug\net8.0\refint\SalesManagement.Domain.dll
+C:\Users\ledis\source\repos\SalesManagement-API\SalesManagement.Domain\obj\Debug\net8.0\SalesManagement.Domain.pdb
+C:\Users\ledis\source\repos\SalesManagement-API\SalesManagement.Domain\obj\Debug\net8.0\ref\SalesManagement.Domain.dll

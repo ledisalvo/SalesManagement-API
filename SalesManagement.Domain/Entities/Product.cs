@@ -1,4 +1,6 @@
-﻿namespace SalesManagement.Domain.Entities
+﻿using SalesManagement.Domain.Exceptions;
+
+namespace SalesManagement.Domain.Entities
 {
     public class Product
     {

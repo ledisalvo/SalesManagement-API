@@ -1,0 +1,10 @@
+﻿################################################################################
+# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+################################################################################
+
+/SalesManagement.Api/bin/Debug/net8.0
+/SalesManagement.Api/obj
+/SalesManagement.Application/bin/Debug/net8.0
+/SalesManagement.Domain/bin/Debug/net8.0
+/SalesManagement.Infrastructure/bin/Debug/net8.0
+/SalesManagement.Infrastructure/obj
